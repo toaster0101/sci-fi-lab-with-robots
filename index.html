@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+        <title>gltf</title>
+    </head>
+    <body>
+        <a-scene>
+            <a-assets>
+                <a-asset-item id="budrs" src="buster_drone-20250801T151106Z-1-001/buster_drone/scene.gltf"></a-asset-item>
+                <a-asset-item id="s9m" src="s9_mini_drone-20250801T151107Z-1-001/s9_mini_drone/scene.gltf"></a-asset-item>
+                <a-asset-item id="scil" src="scientific_lab-20250801T151109Z-1-001/scientific_lab/scene.gltf"></a-asset-item>
+                <a-asset-item id="scid" src="scifi_drone_1.1-20250801T151111Z-1-001/scifi_drone_1.1/scene.gltf"></a-asset-item>
+            </a-assets>
+            <a-entity gltf-model="#scil"></a-entity>
+            <a-entity animation-mixer position="-3.1 2 5.1" gltf-model="#s9m" scale="0.5 0.5 0.5"></a-entity>
+            <a-entity animation-mixer gltf-model="#budrs" position="-7.1 1.5 5.1"></a-entity>
+            <a-entity animation-mixer position="-12 2.5 5.1" gltf-model="#scid" scale="0.01 0.01 0.01"></a-entity>
+            <a-camera position="-2.44032 1.5 3.01433" camera="" rotation="-16.042818263663047 -48.58682102709402 0" look-controls="" wasd-controls="" data-aframe-inspector-original-camera=""></a-camera>
+        </a-scene>
+    </body>
+</html>
